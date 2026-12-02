@@ -31,6 +31,7 @@ for k_ = 1:numel(figs_)
     set(figs_(k_), 'Position', [100 100 1400 800]);
     drawnow;
     if k_ <= numel(noms_), nom_ = noms_{k_}; else, nom_ = sprintf('figure_%02d', k_); end
+    if strcmp(nom_, '06_spectrogramme_3d'), view(findobj(figs_(k_), 'Type', 'axes'), 3); end  % vue en perspective pour le README
     exportgraphics(figs_(k_), fullfile(outDir_, [nom_ '.png']), 'Resolution', 150);
 end
 
