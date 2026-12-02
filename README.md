@@ -125,7 +125,7 @@ L'axe des fréquences couvre tout le spectre de la FFT, de 0 à $F_s$ = 48 kHz, 
 - **le bruit** forme un « tapis » uniforme et permanent de 11,8 à 24 kHz, prolongé par son image miroir jusqu'à 36,2 kHz.
 
 <p align="center">
-<img width="900" src="media/figures/06_spectrogramme_mesh.png" alt="Spectrogramme" />
+<img width="900" src="media/figures/06_spectrogramme_3d.png" alt="Spectrogramme" />
 </p>
 
 ## 6. Structure du filtre
