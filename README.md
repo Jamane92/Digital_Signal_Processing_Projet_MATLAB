@@ -118,7 +118,11 @@ Le plateau de bruit au-delà de 11,8 kHz a disparu, et le signal filtré retrouv
 
 ## 5. Spectrogramme
 
-Tâche complémentaire : tracer le module en fonction de la fréquence **et** du temps (`mesh`, fenêtres de 1 000 échantillons sans recouvrement, vue de dessus avec `view(0,90)`). L'axe des fréquences couvre tout le spectre de la FFT, de 0 à $F_s$ = 48 kHz, qui est symétrique autour de 24 kHz. La voix apparaît donc sur les deux bords, en taches qui suivent les syllabes au fil du temps. Le bruit forme une bande uniforme, présente en permanence de 11,8 à 24 kHz, prolongée par son image miroir jusqu'à 36,2 kHz.
+Tâche complémentaire : tracer le module en fonction de la fréquence **et** du temps (`mesh`, fenêtres de 1 000 échantillons sans recouvrement). Le sujet demandait une vue de dessus (`view(0,90)`). La vue en perspective ci-dessous est plus parlante, car elle montre aussi l'amplitude.
+
+L'axe des fréquences couvre tout le spectre de la FFT, de 0 à $F_s$ = 48 kHz, symétrique autour de 24 kHz :
+- **la voix** forme les pics des deux bords (sous ~5 kHz, et son image miroir au-dessus de 43 kHz), qui suivent les syllabes au fil du temps ;
+- **le bruit** forme un « tapis » uniforme et permanent de 11,8 à 24 kHz, prolongé par son image miroir jusqu'à 36,2 kHz.
 
 <p align="center">
 <img width="900" src="media/figures/06_spectrogramme_mesh.png" alt="Spectrogramme" />
